@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Artist Stories</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #060808;
+        }
+
+        .header {
+            background-color: #222;
+            color: rgb(224, 228, 216);
+            padding: 20px;
+            text-align: center;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .artist-section {
+            width: 90%;
+            margin: 40px auto;
+            background: rgb(34, 32, 32);
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+        }
+
+        .artist-header {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .artist-header img {
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 3px solid #333;
+        }
+
+        .artist-header h2 {
+            margin: 0;
+            font-size: 26px;
+            color: #222;
+        }
+
+        .line {
+            width: 100%;
+            height: 3px;
+            background: #333;
+            margin: 25px 0;
+            border-radius: 3px;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .gallery img {
+            width: 100%;
+            border-radius: 12px;
+            box-shadow: 0 0 10px rgba(48, 47, 47, 0.15);
+        }
+
+        .footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">Artist Detail Page</div>
+
+    <!-- Navigation Bar -->
+    <nav style="background:#111; padding:15px; text-align:center;">
+        <a href="#" style="color:white; margin:0 15px; text-decoration:none; font-size:18px;">Home</a>
+        <a href="#" style="color:white; margin:0 15px; text-decoration:none; font-size:18px;">Gallery</a>
+        <a href="#" style="color:white; margin:0 15px; text-decoration:none; font-size:18px;">Artists</a>
+    </nav>
+
+    <!-- Pablo Picasso Only -->
+    <div class="artist-section">
+        <div class="artist-header" style="align-items:flex-start;">
+            <img src="pablo_picasso.jpg" alt="Pablo Picasso" style="object-fit:cover; width:170px; height:170px;">
+            <h2 style="margin-top:40px;">Pablo Picasso</h2>
+        </div>
+
+        <div class="line"></div>
+
+        <!-- Artist Bio -->
+        <p style="font-size:18px; line-height:1.7; color:rgb(245, 238, 238); margin-bottom:25px;">
+            Pablo Picasso (1881–1973) was a Spanish painter, sculptor, printmaker, and one of the most influential artists of the 20th century. He co-founded the Cubist movement and transformed modern art with his bold experiments in color, form, and abstraction. His artworks explore themes of war, love, identity, and human emotion.
+        </p>
+
+        <div class="gallery">
+            <div>
+                <img src="picasso_la_vie.jpg" alt="La Vie">
+                <p style="margin-top:10px; font-size:16px; color:rgb(243, 242, 242);">
+                    <strong>The Old Guitarist:
+                    </strong><br>
+                    Picasso painted this picture after the suicide of his close friend Casagemas in 1903, and he painted this work in Madrid..
+                </p>
+            </div>
+
+            <div>
+                <img src="picasso_guernica.jpg" alt="Guernica">
+                <p style="margin-top:10px; font-size:16px; color:rgb(240, 235, 235);">
+                    <strong>Guernica (1937)</strong><br>
+                    One of the most powerful anti‑war paintings in history, created in response to the bombing of Guernica during the Spanish Civil War.
+                </p>
+            </div>
+
+            <div>
+                <img src="picasso_fall_of_icarus.jpg" alt="The Fall of Icarus">
+                <p style="margin-top:10px; font-size:16px; color:rgb(243, 239, 239);">
+                    <strong>The Fall of Icarus</strong><br>
+                    A reinterpretation of the Greek myth, blending Picasso’s abstract style with symbolic storytelling.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">© 2025 Art Gallery</div>
+
+</body>
+</html>
